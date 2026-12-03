@@ -1,0 +1,43 @@
+{
+  "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/index.json",
+  "@type": [
+    "catalog:CatalogRoot",
+    "PackageRegistration",
+    "catalog:Permalink"
+  ],
+  "count": 1,
+  "items": [
+    {
+      "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/index.json",
+      "lower": "1.1.0",
+      "upper": "1.1.0",
+      "count": 1,
+      "items": [
+        {
+          "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/1.1.0.json",
+          "packageContent": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/Lightware-UCX-Matrix.1.1.0.nupkg",
+          "catalogEntry": {
+            "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/1.1.0.json",
+            "authors": "Isaac Porter",
+            "copyright": "2026 Isaac Porter",
+            "dependencyGroups": [],
+            "description": "Controls a Lightware Taurus UCX video matrix (UCX-2x1 or UCX-4x2) over IP: input signal detection, per-output source switching, output mute and device information. Installation via this personal package requires Q-SYS Designer 10.1 or later. Plugin version: 1.1.0.0.",
+            "iconUrl": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/src/assets/lightware-logo-128px.png",
+            "id": "Lightware-UCX-Matrix",
+            "isPrerelease": false,
+            "language": "",
+            "licenseUrl": "",
+            "packageContent": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/Lightware-UCX-Matrix.1.1.0.nupkg",
+            "projectUrl": "https://github.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix",
+            "requireLicenseAcceptance": false,
+            "summary": "Control a Lightware Taurus UCX video matrix over IP.",
+            "tags": "Video Matrix Switcher Lightware",
+            "version": "1.1.0",
+            "releaseNotes": "Published as a Q-SYS Personal Package.",
+            "published": "2026-12-03T15:31:41Z"
+          }
+        }
+      ]
+    }
+  ]
+}

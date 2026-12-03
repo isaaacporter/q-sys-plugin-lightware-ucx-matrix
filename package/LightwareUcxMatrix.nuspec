@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Template for the Q-SYS Personal Package. build_package.ps1 fills the
+  $token$ values and packs it; do not pack this file directly.
+-->
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>$id$</id>
+    <version>$version$</version>
+    <title>Lightware UCX Matrix</title>
+    <authors>Isaac Porter</authors>
+    <owners>Isaac Porter</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <icon>content\icon.png</icon>
+    <iconUrl>$iconUrl$</iconUrl>
+    <projectUrl>$projectUrl$</projectUrl>
+    <description>Controls a Lightware Taurus UCX video matrix (UCX-2x1 or UCX-4x2) over IP: input signal detection, per-output source switching, output mute and device information. Installation via this personal package requires Q-SYS Designer 10.1 or later. Plugin version: $pluginVersion$.</description>
+    <summary>Control a Lightware Taurus UCX video matrix over IP.</summary>
+    <releaseNotes>$releaseNotes$</releaseNotes>
+    <copyright>2026 Isaac Porter</copyright>
+    <tags>Video Matrix Switcher Lightware</tags>
+  </metadata>
+  <files>
+    <file src="$qplug$" target="content" />
+    <file src="$icon$" target="content\icon.png" />
+  </files>
+</package>
