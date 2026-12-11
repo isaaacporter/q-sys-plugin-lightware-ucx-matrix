@@ -1,12 +1,4 @@
-input_count, output_count = string.match(props["Model"].Value, "UCX-(%d+)x(%d+)") -- not sure why this doesn't work
-
-if props["Model"].Value == "UCX-2x1" then
-    input_count, output_count = 2, 1
-elseif props["Model"].Value == "UCX-4x2" then
-    input_count, output_count = 4, 2
-else
-    input_count, output_count = 4, 2 -- default
-end
+local input_count, output_count = GetCounts(props["Model"].Value)
 
 local title_size = {224, 32}
 local btn_size = {32, 24}

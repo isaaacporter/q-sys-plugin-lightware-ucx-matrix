@@ -6,6 +6,6 @@ table.insert(props, {
 table.insert(props, {
     Name = "Model",
     Type = "enum",
-    Choices = {"UCX-2x1", "UCX-4x2"},
-    Value = "UCX-4x2"
+    Choices = ModelChoices,
+    Value = DefaultModel
 })

@@ -2,6 +2,7 @@
 -- ButtonType ( ControlType == Button ) can be Momentary, Toggle or Trigger
 -- IndicatorType ( ControlType == Indicator ) can be Led, Meter, Text or Status
 -- ControlUnit ( ControlType == Knob ) can be Hz, Float, Integer, Pan, Percent, Position or Seconds
+local input_count, output_count = GetCounts(props["Model"].Value)
 ctrls = {
     -- System Pins
     {
