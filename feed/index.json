@@ -10,8 +10,8 @@
     {
       "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/index.json",
       "lower": "1.1.0",
-      "upper": "1.2.0",
-      "count": 2,
+      "upper": "1.2.1",
+      "count": 3,
       "items": [
         {
           "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/1.1.0.json",
@@ -59,6 +59,30 @@
             "version": "1.2.0",
             "releaseNotes": "Adds the UCX-TPX models (UCX-2x1, DCX-3x1, UCX-3x3, UCX-4x3). Online status, input signal and device info now work on TPX devices. Fixes route echo and startup switch commands.",
             "published": "2026-12-11T17:49:36Z"
+          }
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/1.2.1.json",
+          "packageContent": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/Lightware-UCX-Matrix.1.2.1.nupkg",
+          "catalogEntry": {
+            "@id": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/1.2.1.json",
+            "authors": "Isaac Porter",
+            "copyright": "2026 Isaac Porter",
+            "dependencyGroups": [],
+            "description": "Controls a Lightware Taurus UCX video matrix (UCX-2x1 or UCX-4x2) over IP: input signal detection, per-output source switching, output mute and device information. Installation via this personal package requires Q-SYS Designer 10.1 or later. Plugin version: 1.2.1.0.",
+            "iconUrl": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/src/assets/lightware-logo-128px.png",
+            "id": "Lightware-UCX-Matrix",
+            "isPrerelease": false,
+            "language": "",
+            "licenseUrl": "",
+            "packageContent": "https://raw.githubusercontent.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix/main/feed/Lightware-UCX-Matrix.1.2.1.nupkg",
+            "projectUrl": "https://github.com/isaaacporter/q-sys-plugin-lightware-ucx-matrix",
+            "requireLicenseAcceptance": false,
+            "summary": "Control a Lightware Taurus UCX video matrix over IP.",
+            "tags": "Video Matrix Switcher Lightware",
+            "version": "1.2.1",
+            "releaseNotes": "Renames the DCX-3x1 model choice to UCX-3x1.",
+            "published": "2026-12-11T17:56:21Z"
           }
         }
       ]

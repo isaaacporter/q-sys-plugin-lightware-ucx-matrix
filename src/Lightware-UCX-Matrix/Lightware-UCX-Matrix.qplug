@@ -1,10 +1,10 @@
 -- Information block for the plugin
 PluginInfo = {
     Name = "Lightware~UCX Matrix v1.2", -- The tilde here indicates folder structure in the Shematic Elements pane
-    Version = "1.2.0.0",
-    BuildVersion = "1.2.0.0",
+    Version = "1.2.1.0",
+    BuildVersion = "1.2.1.0",
     Id = "be5d626d-247e-4061-affa-f8ae80dab9eb", -- show this is just a unique id. Show some commented out 'fun' unique ids
-    Description = "Control for Lightware UCX-TPX range of Video Matrices (UCX-2x1, DCX-3x1, UCX-3x3, UCX-4x3)",
+    Description = "Control for Lightware UCX-TPX range of Video Matrices (UCX-2x1, UCX-3x1, UCX-3x3, UCX-4x3)",
     ShowDebug = false,
     Author = "Isaac Porter"
 }
@@ -24,10 +24,10 @@ local Colors = {
 -- matching the LW3 port numbers I1..IN and O1..OM. The welcome screen generator
 -- (I(N+1) on every model) is deliberately not exposed as a route.
 --   UCX-2x1: UCX-2x1-TPX-TX20 (I1 USB-C, I2 HDMI; O1 TPX out)
---   DCX-3x1: DCX-3x1-TPX-TX10 (I1 USB-C, I2-I3 HDMI; O1 TPX out)
+--   UCX-3x1: UCX-3x1-TPX-TX10 (I1 USB-C, I2-I3 HDMI; O1 TPX out)
 --   UCX-3x3: UCX-3x3-TPX-RX20 (I1 TPX in, I2-I3 HDMI; O1-O3 HDMI)
 --   UCX-4x3: UCX-4x3-TPX-TX20 (I1-I2 USB-C, I3-I4 HDMI; O1 TPX out, O2-O3 HDMI)
-ModelChoices = {"UCX-2x1", "DCX-3x1", "UCX-3x3", "UCX-4x3"}
+ModelChoices = {"UCX-2x1", "UCX-3x1", "UCX-3x3", "UCX-4x3"}
 DefaultModel = "UCX-4x3"
 
 -- Input and output counts for a model name. Called by GetControls, GetControlLayout

@@ -12,10 +12,10 @@ local Colors = {
 -- matching the LW3 port numbers I1..IN and O1..OM. The welcome screen generator
 -- (I(N+1) on every model) is deliberately not exposed as a route.
 --   UCX-2x1: UCX-2x1-TPX-TX20 (I1 USB-C, I2 HDMI; O1 TPX out)
---   DCX-3x1: DCX-3x1-TPX-TX10 (I1 USB-C, I2-I3 HDMI; O1 TPX out)
+--   UCX-3x1: UCX-3x1-TPX-TX10 (I1 USB-C, I2-I3 HDMI; O1 TPX out)
 --   UCX-3x3: UCX-3x3-TPX-RX20 (I1 TPX in, I2-I3 HDMI; O1-O3 HDMI)
 --   UCX-4x3: UCX-4x3-TPX-TX20 (I1-I2 USB-C, I3-I4 HDMI; O1 TPX out, O2-O3 HDMI)
-ModelChoices = {"UCX-2x1", "DCX-3x1", "UCX-3x3", "UCX-4x3"}
+ModelChoices = {"UCX-2x1", "UCX-3x1", "UCX-3x3", "UCX-4x3"}
 DefaultModel = "UCX-4x3"
 
 -- Input and output counts for a model name. Called by GetControls, GetControlLayout
